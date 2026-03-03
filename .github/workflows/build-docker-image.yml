@@ -27,8 +27,7 @@ jobs:
 
       - name: Build Docker image
         run: |
-          docker build -t adityaweb08/myapp:${{ github.sha }} .
-
+         docker build -t adityaweb08/myapp:${{ github.sha }} ./my-project
       - name: Push Docker image
         if: github.ref == 'refs/heads/main'
         run: |
